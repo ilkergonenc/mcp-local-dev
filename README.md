@@ -30,7 +30,7 @@ cd mcp-local-dev
 npm install
 
 # Start development mode
-npm run dev
+npm run server:dev
 ```
 
 ---
@@ -88,7 +88,7 @@ and enter the following configuration manually:
 
   ```json
   "command": "npm",
-  "args": ["run", "dev"]
+  "args": ["run", "server:dev"]
   ```
 
 - Both environments (Cursor and VSCode) will automatically detect the server once it’s started and list available tools and resources.

@@ -5,11 +5,11 @@
   "description": "A minimal local MCP server template designed for AI-assisted development environments. It provides a foundation for referencing local codebases, documentation, and best practices directly through the Model Context Protocol.",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "tsx src/server.ts",
-    "build": "tsc",
-    "watch": "tsc --watch",
-    "start": "node build/server.js",
-    "inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run server:dev"
+    "server:dev": "tsx src/server.ts",
+    "server:build": "tsc",
+    "server:watch": "tsc --watch",
+    "server:start": "node build/server.js",
+    "server:inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run server:dev"
   },
   "keywords": [
     "MCP",
