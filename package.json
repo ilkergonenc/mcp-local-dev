@@ -1,0 +1,40 @@
+{
+  "name": "mcp-local-dev",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A minimal local MCP server template designed for AI-assisted development environments. It provides a foundation for referencing local codebases, documentation, and best practices directly through the Model Context Protocol.",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/server.js",
+    "inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run server:dev"
+  },
+  "keywords": [
+    "MCP",
+    "Model",
+    "Context",
+    "Protocol",
+    "AI",
+    "Node",
+    "TypeScript",
+    "Local",
+    "Development"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ilkergonenc/mcp-local-dev.git"
+  },
+  "author": "İlker Gönenc <ilkergonenc@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.15.0",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
